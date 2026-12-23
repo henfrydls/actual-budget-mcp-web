@@ -8,7 +8,7 @@ Landing page for [actual-budget-mcp](https://github.com/henfrydls/actual-budget-
 
 - Animated terminal demo showing real budget queries, projections, and transactions
 - "How it works" walkthrough with architecture diagram
-- Tool breakdown: 18 tools across Read, Analyze, and Write categories
+- Tool breakdown: 44 tools across Read, Analyze, and Write categories
 - One-click install command copy
 - Dark minimal design, WCAG accessible, responsive
 

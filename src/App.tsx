@@ -39,7 +39,8 @@ const differentiators = [
   'Natural dates in English and Spanish - "last month", "este mes", "hace 3 meses"',
   'Over HTTP when you need it - one server for remote clients, a read path and a write path, each behind its own token',
   'More than one budget from one server, each opened in its own process and named in the reply',
-  'Built on @actual-app/api 26.11, and tested against the version you install',
+  'Speaks the 2026-07-28 MCP protocol and the earlier ones, so new and older clients both connect',
+  'Built on @actual-app/api 26.12, and tested against the version you install',
 ]
 
 function App() {
