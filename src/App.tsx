@@ -39,7 +39,8 @@ const differentiators = [
   'Natural dates in English and Spanish - "last month", "este mes", "hace 3 meses"',
   'Over HTTP when you need it - one server for remote clients, a read path and a write path, each behind its own token',
   'More than one budget from one server, each opened in its own process and named in the reply',
-  'Built on @actual-app/api 26.11, and tested against the version you install',
+  'Speaks the 2026-07-28 MCP protocol and the earlier ones, so new and older clients both connect',
+  'Built on @actual-app/api 26.12, and tested against the version you install',
 ]
 
 function App() {
@@ -101,7 +102,7 @@ function App() {
             {/* Trust line */}
             <div className="flex items-center justify-center gap-2 mt-8 text-[#7e7e85] text-sm">
               <ShieldIcon className="w-3.5 h-3.5" />
-              <span>Runs locally by default. Your financial data never leaves your machine.</span>
+              <span>Runs on your machine by default. What you ask about goes to the AI model you use, and nowhere else.</span>
             </div>
             <p className="text-center mt-2 text-[#7e7e85] text-sm">
               Listed in the{' '}
@@ -149,7 +150,7 @@ function App() {
               {
                 step: '02',
                 title: 'Point it at your Actual Budget',
-                desc: 'Set your server URL and password. Your data stays on your machine. Nothing is sent anywhere.',
+                desc: 'Set your server URL and password. The server talks directly to your Actual Budget.',
               },
               {
                 step: '03',
@@ -173,7 +174,7 @@ function App() {
           <div
             className="mt-14 font-mono text-xs text-center"
             role="img"
-            aria-label="Architecture: Claude connects to actual-budget-mcp, which connects to your local Actual Budget instance. All connections are local."
+            aria-label="Architecture: Claude connects to actual-budget-mcp, which connects to your local Actual Budget instance."
           >
             <div className="flex flex-col items-center gap-2 sm:inline-flex sm:flex-row sm:gap-3 text-[#7e7e85]">
               <span className="border border-white/[0.09] rounded px-3 py-1.5 bg-[#141417]">
@@ -190,7 +191,7 @@ function App() {
                 Actual Budget
               </span>
             </div>
-            <p className="text-[#7e7e85] mt-3">Local connection only. No cloud. No intermediaries.</p>
+            <p className="text-[#7e7e85] mt-3">No extra service in between. Use a local model to keep everything on your machine.</p>
           </div>
         </Section>
 
