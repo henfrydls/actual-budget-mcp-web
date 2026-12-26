@@ -25,7 +25,7 @@ const categories = [
   },
   {
     name: 'Write & maintain',
-    count: 28,
+    count: 29,
     tools: 'create · split · update · delete · transfer · recategorize · budget amounts · categories · payees · rules · accounts · bank sync · currency reconciliation · sync repair',
   },
 ]
@@ -33,6 +33,7 @@ const categories = [
 const differentiators = [
   'Deletes stop and ask - every destructive tool shows what it will remove and waits for you to confirm',
   'Read-only mode - set ACTUAL_READ_ONLY=1 and the write tools disappear from the model entirely',
+  'Fix many at once - edit up to 100 transactions in one call, or run your saved rules on old ones, with a preview before anything is written',
   'Analysis, not just lookups - projections, category trends, budget vs actual',
   'Multi-currency that survives reality - split transactions and residual reconciliation',
   'Say names, not IDs - "Checking" or "Groceries", not UUIDs',
@@ -220,7 +221,7 @@ function App() {
             Read, analyze, and edit.
           </h2>
           <p className="text-[#7e7e85] mb-10 text-sm">
-            44 tools across 3 categories. Everything you need without leaving the conversation.
+            45 tools across 3 categories. Everything you need without leaving the conversation.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-14">
